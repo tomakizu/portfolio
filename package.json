@@ -19,5 +19,8 @@
     "usebootstrap": "^3.5.104",
     "vue": "latest",
     "vue-router": "latest"
+  },
+  "overrides": {
+    "vite": "~8.3.8"
   }
 }
